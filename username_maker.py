@@ -1,0 +1,6 @@
+full_name=input("enter your full name:")
+username=full_name.strip()
+username=username.lower()
+username=username.replace(" ","")
+print("username is :",username)
+print("Email:",f"{username}@gmail.com")
