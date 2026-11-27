@@ -1,0 +1,7 @@
+sentence=input("Enter your sentence:")
+word=sentence.split()
+print(word)
+set1=set(word)
+print("Total word:",len(word))
+print("Unique word:",len(set1))
+print(sorted(set1))
